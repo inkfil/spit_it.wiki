@@ -1,0 +1,1 @@
+# This is our Tech Used to develop EdgeKit.
