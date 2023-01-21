@@ -1,4 +1,4 @@
-# My menu
+# TOC
 * [[Project]]
 * [[AI Stack]]
 * [[Software Stack]]
