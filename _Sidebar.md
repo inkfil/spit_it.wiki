@@ -1,4 +1,5 @@
-Project
-AI Stack
-Software Stack
-Team
+# My menu
+* [[Project]]
+* [[AI Stack]]
+* [[Software Stack]]
+* [[Team]]
