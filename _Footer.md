@@ -1,1 +1,1 @@
-copyright © spit-it team.
+copyright © 2023 spit-it team.
